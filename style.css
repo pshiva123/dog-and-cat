@@ -1,0 +1,17 @@
+body{
+    display:flex;
+    justify-content: space-evenly;
+}
+
+#cat{
+    height:400px;
+    width:500px;
+}
+#dog{
+    height:400px;
+    width:500px;
+}
+.imgstyle{
+    height:300px;
+    width:400px;
+}
